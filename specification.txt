@@ -1,0 +1,13 @@
+HTML TAGS USED:
+<nav>, <header>, <footer>, <button>, <form>, <input>, <textarea>, <ul>, <img>, <blockquote>
+
+CSS SELECTORS AND PROPERTIES:
+Selectors: body, h1, .container p, footer, button:hover
+Properties: background-color, color, font-family, font-weight, font-size, line-height, transform, transition
+
+BOOTSTRAP:
+Used Bootstrap’s navbar, container, grid, buttons, and forms for layout and styling.
+
+JAVASCRIPT:
+Added interactivity through alert popups when clicking buttons and submitting the contact form.
+Used event listeners to handle button clicks and form submissions.

@@ -1,0 +1,53 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.about-text {
+  max-width: 850px;
+  margin: 0 auto 15px auto;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.cert-badge {
+  width: 180px;
+  height: auto;
+  margin: 15px 0;
+}
+
+h1, h2 {
+  font-weight: 600;
+}
+
+.container p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+ul li {
+  margin-bottom: 5px;
+}
+
+footer {
+  background-color: #343a40;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+a:hover {
+  color: #007bff;
+  text-decoration: underline;
+}
+
